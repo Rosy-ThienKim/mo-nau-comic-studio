@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "MƠ NÂU — Comic Studio",
+  "short_name": "MƠ NÂU",
+  "description": "Không gian sáng tạo truyện tranh của riêng bạn.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5eddf",
+  "theme_color": "#f5eddf",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
