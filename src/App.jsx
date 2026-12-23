@@ -14,7 +14,7 @@ import {
   Palette,
 } from "lucide-react";
 
-import DrawingStudio from "./DrawingStudio.jsx";
+import DrawingStudio from "../DrawingStudio.jsx";
 
 const menu = [
   { id: "home", label: "Trang chủ", icon: House },
@@ -49,12 +49,11 @@ export default function App() {
         <nav className="navigation">
           {menu.map((item) => {
             const Icon = item.icon;
+
             return (
               <button
                 key={item.id}
-                className={`nav-item ${
-                  active === item.id ? "active" : ""
-                }`}
+                className={`nav-item ${active === item.id ? "active" : ""}`}
                 onClick={() => setActive(item.id)}
               >
                 <Icon size={19} strokeWidth={1.7} />
@@ -105,11 +104,13 @@ export default function App() {
                     <Sparkles size={14} />
                     YOUR LITTLE CREATIVE WORLD
                   </div>
+
                   <h2>
                     Chào mừng đến
                     <br />
                     với <em>MƠ NÂU.</em>
                   </h2>
+
                   <p>
                     Một góc nhỏ để vẽ, viết và biến những
                     ý tưởng thành câu chuyện của riêng bạn.
@@ -157,6 +158,7 @@ export default function App() {
                     <span className="section-kicker">YOUR WORKSPACE</span>
                     <h3>Góc sáng tạo</h3>
                   </div>
+
                   <span className="section-caption">
                     Mọi thứ bắt đầu từ một ý tưởng.
                   </span>
@@ -171,6 +173,7 @@ export default function App() {
                       <Brush size={39} strokeWidth={1.2} />
                       <span className="art-spark">✳</span>
                     </div>
+
                     <div className="card-info">
                       <div>
                         <strong>Bàn vẽ</strong>
@@ -188,6 +191,7 @@ export default function App() {
                       <BookOpen size={39} strokeWidth={1.2} />
                       <span className="art-star">✧</span>
                     </div>
+
                     <div className="card-info">
                       <div>
                         <strong>Xưởng truyện</strong>
@@ -205,6 +209,7 @@ export default function App() {
                       <Layers size={39} strokeWidth={1.2} />
                       <span className="art-flower">✿</span>
                     </div>
+
                     <div className="card-info">
                       <div>
                         <strong>Thư viện</strong>
@@ -220,6 +225,7 @@ export default function App() {
                 <div className="bottom-note-icon">
                   <WandSparkles size={20} />
                 </div>
+
                 <div>
                   <strong>Ý tưởng hôm nay của bạn là gì?</strong>
                   <p>
@@ -227,6 +233,7 @@ export default function App() {
                     Cứ để trí tưởng tượng dẫn lối.
                   </p>
                 </div>
+
                 <Palette size={26} className="note-palette" />
               </section>
             </>
@@ -238,14 +245,18 @@ export default function App() {
                   strokeWidth: 1.4,
                 })}
               </div>
+
               <span className="section-kicker">
                 MƠ NÂU CREATIVE SPACE
               </span>
+
               <h2>{current.label}</h2>
+
               <p>
                 Không gian này đang được xây dựng.
                 Những công cụ sáng tạo sẽ sớm xuất hiện tại đây.
               </p>
+
               <button
                 className="back-home"
                 onClick={() => setActive("home")}
