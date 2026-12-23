@@ -5,7 +5,6 @@ import {
   Brush,
   FolderHeart,
   House,
-  Image,
   Layers,
   Plus,
   Settings,
@@ -13,8 +12,9 @@ import {
   WandSparkles,
   ChevronRight,
   Palette,
-  Clock3,
 } from "lucide-react";
+
+import DrawingStudio from "./DrawingStudio.jsx";
 
 const menu = [
   { id: "home", label: "Trang chủ", icon: House },
@@ -26,6 +26,10 @@ const menu = [
 
 export default function App() {
   const [active, setActive] = useState("home");
+
+  if (active === "draw") {
+    return <DrawingStudio onBack={() => setActive("home")} />;
+  }
 
   const current = menu.find((item) => item.id === active);
 
@@ -55,9 +59,7 @@ export default function App() {
               >
                 <Icon size={19} strokeWidth={1.7} />
                 <span>{item.label}</span>
-                {active === item.id && (
-                  <span className="nav-dot" />
-                )}
+                {active === item.id && <span className="nav-dot" />}
               </button>
             );
           })}
